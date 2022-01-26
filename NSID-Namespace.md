@@ -3,7 +3,7 @@
 > **`type:source/name`**
 > * `type`: path identifying the object type, from generic to more specific (e.g. `card.action`).
 > * `source`: base or expansion source (e.g. `base`, `pok`, `codex.ordinian`, `homebrew.discordant_stars`).
-> * `name`: the specific object (e.g. 'direct_hit.2').
+> * `name`: the specific object (e.g. `direct_hit.2`).
 
 NSIDs are lowercase restricted to `[a-z0-9_]`, using `.` component delimiters.
 
@@ -19,7 +19,7 @@ The `src/lib/object-namespace.js` library provides convenience methods for testi
 
 The vast majority of TI4 objects are scripting inert.  The "Diplomatic Pressure" PoK action card is enforced by players, the only things that need to care about it are the graveyard that moves it to the Action discard pile and game setup packing it away when not playing with the PoK expansion.
 
-The NSID lets the graveyard and setup scripts process those objects without other lookups.  Moreover homebrew can often set the correct NSID to work with existing game scripts without explicitly injecting card metadata, etc.
+The NSID lets the graveyard and setup scripts process those objects without other lookups.  Moreover homebrew can often set the correct NSID to work with existing game scripts without explicitly injecting card metadata.
 
 ### Examples
 
