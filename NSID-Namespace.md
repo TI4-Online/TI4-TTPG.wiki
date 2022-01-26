@@ -1,4 +1,4 @@
-"NSID" is the name space string in template metadata used to name each object, akin to a GUID.  Each NSID looks like:
+"NSID" is the name space string in template metadata used as a locale-independent object name, akin to a GUID.  Each NSID looks like:
 
 > **`type:source/name`**
 > * `type`: path identifying the object type, from generic to more specific (e.g. `card.action`).
