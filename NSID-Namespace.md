@@ -7,8 +7,6 @@
 
 NSIDs are lowercase restricted to `[a-z0-9_]`, using `.` component delimiters.
 
-Using a simple string instead of JSON makes it very efficient to filter objects at runtime.  Moreover the value is shared at the object template level, so richer data can be linked to the NSID in scripts that need it.
-
 ### Using NSIDs
 
 At runtime fetch the NSID via `GameObject.getTemplateMetadata()`.  When NSID isn't specific enough (e.g. `unit:base/dreadnought` is shared by different player colors) use `GameObject.getOwningPlayerSlot()` to find the associated player.
@@ -16,6 +14,8 @@ At runtime fetch the NSID via `GameObject.getTemplateMetadata()`.  When NSID isn
 The `src/lib/object-namespace.js` library provides convenience methods for testing and parsing NSIDs.
 
 ### Why?
+
+Using a simple string instead of JSON makes it very efficient to filter objects at runtime using string comparison or prefix check followed by further parsing if necessary.
 
 The vast majority of TI4 objects are scripting inert.  The "Diplomatic Pressure" PoK action card is enforced by players, the only things that need to care about it are the graveyard that moves it to the Action discard pile and game setup packing it away when not playing with the PoK expansion.
 
