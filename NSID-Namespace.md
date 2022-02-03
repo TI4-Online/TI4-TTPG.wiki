@@ -21,6 +21,13 @@ The vast majority of TI4 objects are scripting inert.  The "Diplomatic Pressure"
 
 The NSID lets the graveyard and setup scripts process those objects without other lookups.  Moreover homebrew can often set the correct NSID to work with existing game scripts without explicitly injecting card metadata.
 
+### What's in a type?
+
+Type names "what" something is, followed by where to find it.  If you don't need to read the whole type to know where to put something the type may be wrong.  For example:
+
+`token.exploration.attachment` is wrong, as `token.exploration` is enough to know where it belongs.
+`token.attachment.exploration` is correct.
+
 ### Examples
 
 * `card.action:base/direct_hit.1`
