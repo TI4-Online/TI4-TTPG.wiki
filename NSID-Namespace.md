@@ -45,7 +45,11 @@ The NSID lets the graveyard and setup scripts process those objects without othe
 * `token:base/tradegood_commodity_3`
 * `bag.token:base/tradegood_commodity_3`
 * `bag.token:base/tradegood_commodity_3`
-* `token.exploration.attachment:pok/cybernetic_facility`
+
+* `token.attachment.exploration:pok/cybernetic_facility`
+* `token.attachment.ul/geoform`
+* `token.wormhole.exploration:pok/gamma`
+* `token.wormhole.creuss/alpha`
 
 * `unit:base/dreadnought`
 * `unit:pok/mech`
