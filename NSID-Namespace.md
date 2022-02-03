@@ -28,6 +28,11 @@ Type names "what" something is, followed by where to find it.  If you don't need
 `token.exploration.attachment` is wrong, as `token.exploration` is enough to know where it belongs.
 `token.attachment.exploration` is correct.
 
+If an object happens to belong to a faction, place the faction in the type.  If it names the specific faction, place it in the name:
+
+`token.nekro:base/valefar_assimilator_x`
+`card.faction_token:base/nekro`
+
 ### Examples
 
 * `card.action:base/direct_hit.1`
