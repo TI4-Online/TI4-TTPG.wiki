@@ -12,13 +12,13 @@ Install TTPG from Steam.
 
 TTPG uses mod.io to host content.  Create a mod.io account, then click the mod.io area at the top-left inside TTPG to link it.
 
-### TI4 Online TTPG Mod
+### TI4-Online TTPG mod
 
 <https://tabletopplayground.mod.io/ti4>
 
 Once you have a mod.io account subscribe to the TI4 mod, TTPG will automatically download it.  When someone joins a game they will be prompted to download the mod if they don't already have it.
 
-# Configuration
+# TTPG Configuration
 
 The default TTPG settings are very generous, you may wish to turn down some video settings such as downgrade "Epic" to "High" and limit the maximum frame rate.
 
@@ -29,9 +29,46 @@ _"Game" > "Show advanced interface settings" > "Object zoom for ground objects"_
 
 See the [TTPG beginner's guide](https://tabletop-playground.com/knowledge-base/beginners-guide/) for creating and joining games.  Find "Twilight Imperium 4" in the games list and for your first game use the "TI4 Table - Standard" version.
 
+### TI4-Online configuration
+
 Find the game configuration panel:
 
+![game config](https://thumb.modcdn.io/mods/d41d/1732619/thumb_1020x2000/screen_shot_2022-03-21_at_10.24.19_am.jpg)
 
+Set your preferred game options, including:
+* Prophecy of Kings expansion
+* Omega replacements (errata'd cards)
+* Codex 1: Ordinian (action cards)
+* Codex 2: Affinity (relics)
 
+Optionally choose to send anonymized game data for stats tracking.  The host will see a popup confirming send permission.
 
+### Turn order
+
+When first starting a game you see Help, along with the turn order panel.
+
+![help & turns](https://thumb.modcdn.io/mods/d41d/1732619/thumb_1020x2000/screen_shot_2022-03-21_at_10.37.30_am.jpg)
+
+Using "place trade goods and set turns" will adjust the turn order (as well as drafts may randomize them).  When the active player clicks "end turn" turn advances to the next active player.
+
+Each player has a small status pad at the front of their play area.  Clicking "pass" highlights the pass marker, and turn order automatically skips passed players.  Once all players have passed, clicking "end turn" reports all have passed and resets passed markers.
+
+If the need arises, click any player in the turn order panel to set the active turn.
+
+### Building the map.
+
+Click the "map" tab.
+
+![map tab](https://thumb.modcdn.io/mods/d41d/1732619/thumb_1020x2000/screen_shot_2022-03-21_at_10.37.45_am.jpg)
+
+The "map tool" sub-tab can load a map from a string, place planet cards and frontier tokens, etc.  The "premade" tab contains various premade maps.  "Milty" and "SCPT" use a draft method to build the map and select factions, discussion of those is beyond the scope of this introduction.
+
+### Game phases.
+
+* Strategy : the tab contains "place trade goods and set turns", click after all players have selected strategy cards.
+* Action : the tab contains details for different kinds of actions, the tactical action buttons roll for combat.
+* Status : "deal action cards" then "return strategy cards..." cleanup.
+* Agenda : (work in progress)
+
+![action-tactical](https://thumb.modcdn.io/mods/d41d/1732619/thumb_1020x2000/screen_shot_2022-03-21_at_10.38.21_am.jpg)
 
