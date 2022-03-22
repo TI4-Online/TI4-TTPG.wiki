@@ -55,7 +55,7 @@ Each player has a small status pad at the front of their play area.  Clicking "p
 
 If the need arises, click any player in the turn order panel to set the active turn.
 
-### Building the map.
+### Building the map
 
 Click the "map" tab.
 
@@ -63,7 +63,7 @@ Click the "map" tab.
 
 The "map tool" sub-tab can load a map from a string, place planet cards and frontier tokens, etc.  The "premade" tab contains various premade maps.  "Milty" and "SCPT" use a draft method to build the map and select factions, discussion of those is beyond the scope of this introduction.
 
-### Game phases.
+### Game phases
 
 * Strategy : the tab contains "place trade goods and set turns", click after all players have selected strategy cards.
 * Action : the tab contains details for different kinds of actions, the tactical action buttons roll for combat.
@@ -72,3 +72,6 @@ The "map tool" sub-tab can load a map from a string, place planet cards and fron
 
 ![action-tactical](https://thumb.modcdn.io/mods/d41d/1732619/thumb_1020x2000/screen_shot_2022-03-21_at_10.38.21_am.jpg)
 
+### Misc
+
+The "quick roller" near the strategy cards rolls dice.  Set the to-hit value then click the center multiple times to roll click-count number of dice.
