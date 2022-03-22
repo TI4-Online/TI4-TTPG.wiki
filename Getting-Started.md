@@ -16,7 +16,7 @@ TTPG uses mod.io to host content.  Create a mod.io account, then click the mod.i
 
 <https://tabletopplayground.mod.io/ti4>
 
-Once you have a mod.io account subscribe to the TI4 mod, TTPG will automatically download it.  When someone joins a game they will be prompted to download the mod if they don't already have it.
+Once you have a mod.io account subscribe to the TI4 mod, TTPG will automatically download it.  When someone joins a game they will be prompted to download the mod if they don't already have it.  Using a higher resolution scale generates crisper images (combine with capping frame rate to 30 to offset the resolution cost).
 
 # TTPG Configuration
 
