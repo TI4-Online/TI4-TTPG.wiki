@@ -43,6 +43,12 @@ Set your preferred game options, including:
 
 Optionally choose to send anonymized game data for stats tracking.  The host will see a popup confirming send permission.
 
+### Selecting a seat and faction
+
+Click "take seat" on a play area.  From there you may change colors and setup a faction.  Place either a faction token card or faction reference card (both decks are near the scoreboard) in your play area to unpack that, otherwise it will choose a random unpicked faction for you.  You may clean and redo faction unpack.
+
+If you choose a draft you must still take a seat to participate, then it may re-assign your seat and unpack your selected faction when finished.
+
 ### Turn order
 
 When first starting a game you see Help, along with the turn order panel.
