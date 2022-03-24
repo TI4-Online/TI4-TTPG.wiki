@@ -45,7 +45,11 @@ Optionally choose to send anonymized game data for stats tracking.  The host wil
 
 ### Selecting a seat and faction
 
-Click "take seat" on a play area.  From there you may change colors and setup a faction.  Place either a faction token card or faction reference card (both decks are near the scoreboard) in your play area to unpack that, otherwise it will choose a random unpicked faction for you.  You may clean and redo faction unpack.
+Click "take seat" on a play area.  
+
+![take seat ui](https://thumb.modcdn.io/mods/d41d/1732619/thumb_1020x2000/screen_shot_2022-03-24_at_9.22.01_am.jpg)
+
+From there you may change colors and setup a faction.  Place either a faction token card or faction reference card (both decks are near the scoreboard) in your play area to unpack that, otherwise it will choose a random unpicked faction for you.  You may clean and redo faction unpack.
 
 If you choose a draft you must still take a seat to participate, then it may re-assign your seat and unpack your selected faction when finished.
 
