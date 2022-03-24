@@ -82,6 +82,10 @@ The "map tool" sub-tab can load a map from a string, place planet cards and fron
 
 ![action-tactical](https://thumb.modcdn.io/mods/d41d/1732619/thumb_1020x2000/screen_shot_2022-03-21_at_10.38.21_am.jpg)
 
+### Strategy cards
+
+Click "play" on the back side of a strategy card to display the action in each player area.  Each player may select their choice, available choices may vary with faction.  Note that selecting a choice only informs the table of the selection, it does not carry out the action.
+
 ### Misc
 
 The "quick roller" near the strategy cards rolls dice.  Set the to-hit value then click the center multiple times to roll click-count number of dice.
