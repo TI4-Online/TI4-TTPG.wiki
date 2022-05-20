@@ -22,6 +22,8 @@ Once you have a mod.io account subscribe to the TI4 mod, TTPG will automatically
 
 The default TTPG settings are very generous, you may wish to turn down some video settings such as downgrade "Epic" to "High" and limit the maximum frame rate.
 
+Lighting is a little different in TTPG.  Turning up "brightness" to 1.2 or thereabouts looks great.
+
 Enable zoom for "ground" (locked) objects to be able to alt-zoom things like faction sheets:
 _"Game" > "Show advanced interface settings" > "Object zoom for ground objects"_
 
