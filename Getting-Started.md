@@ -91,3 +91,7 @@ Click "play" on the back side of a strategy card to display the action in each p
 ### Misc
 
 The "quick roller" near the strategy cards rolls dice.  Set the to-hit value then click the center multiple times to roll click-count number of dice.
+
+# Save/Load
+
+Right click the table, "save state" to take a local save file.  In the future, right click the table and "load state" to restore it.
