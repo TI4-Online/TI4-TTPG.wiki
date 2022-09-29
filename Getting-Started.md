@@ -27,6 +27,10 @@ Lighting is a little different in TTPG.  Turning up "brightness" to 1.2 or there
 Enable zoom for "ground" (locked) objects to be able to alt-zoom things like faction sheets:
 _"Game" > "Show advanced interface settings" > "Object zoom for ground objects"_
 
+Recommended TTPG settings (especially for laptops!):
+
+![recommended settings](https://thumb.modcdn.io/mods/d41d/1732619/thumb_1020x2000/screenshot2022-08-18at1.19.png)
+
 # Starting a Game
 
 See the [TTPG beginner's guide](https://tabletop-playground.com/knowledge-base/beginners-guide/) for creating and joining games.  Find "Twilight Imperium 4" in the games list and for your first game use the "TI4 Table - Standard" version.
