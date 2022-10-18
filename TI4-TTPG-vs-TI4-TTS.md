@@ -37,7 +37,7 @@ Likewise strategy card popups currently appear over each player area.
 ### TI4-TTPG features not in TTS:
 
 * Codex 3 as a setup time option.
-* Unit, command token bags show remaining unit count.
+* Unit, command token bags show remaining count.
 * Faction re-packing, click to put everything back and choose a different one.
 * Gravity rifts can roll for all ships in the system, drawing a colored ring showing survivors.
 * Whispers play a beep only to the receiving player (instead of the screen flash).
