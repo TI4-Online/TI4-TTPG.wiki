@@ -16,6 +16,10 @@ This wiki discusses the player experience differences between the TTPG and TTS T
 * Milty draft, bag draft, hundreds of premade maps.
 * Build area to calculate build cost and spend.
 * Customizable player colors.
+* Quick roller for simple die rolls.
+* Right click to report cards remaining in a deck.
+* Right click (some) heroes for complex actions.
+* Right click agenda cards to place top or bottom.
 
 Same tools, different place: the TTPG mod centralizes tools into a shared game UI (Absol has named "Savant") rather than scattered over the table and inside tools bags.
 
@@ -23,7 +27,7 @@ Same tools, different place: the TTPG mod centralizes tools into a shared game U
 
 * On-screen UI.  This includes the turn order in the upper right, the "end turn" button at the top of the screen, and strategy card popups.
 * Franken draft.
-* Discordant Stars homebrew.
+* Manual combat roller (set the unit counts yourself).
 
 TTPG offers partial screen UI now, but not yet suitable for our needs.  We expect to migrate to screen UI when ready.  In the interim, we've placed turn order on the side of the table (flat on the table surface, not top-right of screen) as well as short reminder of the current turn in front of each player desk.
 
@@ -31,6 +35,8 @@ Likewise strategy card popups currently appear over each player area.
 
 ### TI4-TTPG features not in TTS:
 
+* Codex 3 as a setup time option.
+* Unit, command token bags show remaining unit count.
 * Faction re-packing, click to put everything back and choose a different one.
 * Gravity rifts can roll for all ships in the system, drawing a colored ring showing survivors.
 * Whispers play a beep only to the receiving player (instead of the screen flash).
@@ -40,6 +46,7 @@ Likewise strategy card popups currently appear over each player area.
 * Bunker draft (variation on Milty draft).
 * Fog of war support where players can only see units in adjacent systems.
 * Whisper stats showing who whispered who over the last 10 minutes.
+* Every generic container (token boxes, command/control token bags, unit bags) is a graveyard.  Throwing a command token in your destroyer bag will return it to the correct place.
 
 Mentak:
 * Combat roller adds an "ambush" button when appropriate.
@@ -51,8 +58,8 @@ Naaz-Rhoka:
 * Exploring with a mech deals two cards, with a button to select which to use.
 
 Yssaril:
-* Right click Mageon Implants to tell the player with the card your action cards.
-* Right click So Aya (commander) right click to tell the player with the card your cards of the given type.
+* Mageon Implants right click to tell the player with the card your action cards.
+* So Aya (commander) right click to tell the player with the card your cards of the given type.
 
 Homebrew:
 * Generic strategy card and per-type (e.g. Agenda) cards work with graveyards, etc, homebrew only need set the card image.
@@ -65,3 +72,7 @@ Behind the scenes technical goodness:
 * Hundreds of technical tests to help validate changes don't break anything.
 * Optional error reporting sends report if a script fails in game.
 * Simple translation framework to build in multiple languages (not yet used).
+
+For Streamers:
+* Overlay data updates in 5 seconds intervals instead of 45.
+* Integration into Twitch overlay and custom modules support.
