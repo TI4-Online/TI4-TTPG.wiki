@@ -20,6 +20,7 @@ This wiki discusses the player experience differences between the TTPG and TTS T
 * Right click to report cards remaining in a deck.
 * Right click (some) heroes for complex actions.
 * Right click agenda cards to place top or bottom.
+* System options to activate, explore, diplomacy, etc.
 
 Same tools, different place: the TTPG mod centralizes tools into a shared game UI (Absol has named "Savant") rather than scattered over the table and inside tools bags.
 
@@ -47,6 +48,7 @@ Likewise strategy card popups currently appear over each player area.
 * Fog of war support where players can only see units in adjacent systems.
 * Whisper stats showing who whispered who over the last 10 minutes.
 * Every generic container (token boxes, command/control token bags, unit bags) is a graveyard.  Throwing a command token in your destroyer bag will return it to the correct place.
+* Right click planet and exploration cards for option to fetch to your planet board.
 
 Mentak:
 * Combat roller adds an "ambush" button when appropriate.
@@ -76,3 +78,11 @@ Behind the scenes technical goodness:
 For Streamers:
 * Overlay data updates in 5 seconds intervals instead of 45.
 * Integration into Twitch overlay and custom modules support.
+
+### Known TTPG bugs:
+
+TTPG has been extremely responsive, fixing bugs usually within a single release cycle.  Known bugs at the time of this writing:
+
+* Alt-zoom on a card sometimes drops, pressing alt again restores the zoom (have not been able to reproduce reliably).
+
+Not a bug per-se, but the default TTPG graphics settings are cranked to 11 and may not be suitable especially for laptops.  See the "getting started" wiki here for recommended graphics settings.
