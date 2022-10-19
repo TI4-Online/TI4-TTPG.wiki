@@ -49,6 +49,7 @@ Likewise strategy card popups currently appear over each player area.
 * Whisper stats showing who whispered who over the last 10 minutes.
 * Every generic container (token boxes, command/control token bags, unit bags) is a graveyard.  Throwing a command token in your destroyer bag will return it to the correct place.
 * Right click planet and exploration cards for option to fetch to your planet board.
+* Fewer cards require "active/idle" toggle because combat rolls know more about the situation.
 
 Mentak:
 * Combat roller adds an "ambush" button when appropriate.
