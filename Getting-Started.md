@@ -31,7 +31,20 @@ Recommended TTPG settings (especially for laptops!):
 
 ![recommended settings](https://thumb.modcdn.io/mods/d41d/1732619/thumb_1020x2000/screenshot2022-08-18at1.19.png)
 
-It's easy to accidentally change camera/other modes because the default key bindings are plain keys.  You may wish to open settings and change things like "Z", "M", "H", (others) to be Shift-Z, etc, or remove them altogether.
+Players may wish to add shift+key to some keybindings to prevent accidentally changing camera mode, etc, when errantly typing a chat message before opening the chat window.  In particular:
+
+* Switch Camera Mode (z)
+* Reset View (p)
+* Measure Mode (m)
+* Measure Movement (x)
+* Ground Mode (g)
+* Zone mode (u)
+* Draw mode (i)
+* Label mode (k)
+* Hide/show card hand (c)
+* Toggle history (h)
+
+In the very least be aware of these, if something seems off after typing without the chat window to receive the keys try these to fix it.
 
 # Starting a Game
 
