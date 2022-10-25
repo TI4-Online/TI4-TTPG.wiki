@@ -31,6 +31,8 @@ Recommended TTPG settings (especially for laptops!):
 
 ![recommended settings](https://thumb.modcdn.io/mods/d41d/1732619/thumb_1020x2000/screenshot2022-08-18at1.19.png)
 
+It's easy to accidentally change camera/other modes because the default key bindings are plain keys.  You may wish to open settings and change things like "Z", "M", "H", (others) to be Shift-Z, etc, or remove them altogether.
+
 # Starting a Game
 
 See the [TTPG beginner's guide](https://tabletop-playground.com/knowledge-base/beginners-guide/) for creating and joining games.  Find "Twilight Imperium 4" in the games list and for your first game use the "TI4 Table - Standard" version.
