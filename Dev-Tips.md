@@ -1,1 +1,0 @@
-%localappdata%\TabletopPlayground\Saved\Logs\TabletopPlayground.log
