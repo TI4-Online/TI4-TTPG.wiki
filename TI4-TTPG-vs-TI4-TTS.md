@@ -26,13 +26,10 @@ Same tools, different place: the TTPG mod centralizes tools into a shared game U
 
 ### TI4-TTS features not (yet) in TTPG:
 
-* On-screen UI.  This includes the turn order in the upper right, the "end turn" button at the top of the screen, and strategy card popups.
 * Franken draft.
 * Manual combat roller (set the unit counts yourself).
 
-TTPG offers partial screen UI now, but not yet suitable for our needs.  We expect to migrate to screen UI when ready.  In the interim, we've placed turn order on the side of the table (flat on the table surface, not top-right of screen) as well as short reminder of the current turn in front of each player desk.
-
-Likewise strategy card popups currently appear over each player area.
+Some screen UI is waiting for movable windows.  In the interim, strategy card popups appear in each player area.
 
 ### TI4-TTPG features not in TTS:
 
@@ -50,6 +47,7 @@ Likewise strategy card popups currently appear over each player area.
 * Every generic container (token boxes, command/control token bags, unit bags) is a graveyard.  Throwing a command token in your destroyer bag will return it to the correct place.
 * Right click planet and exploration cards for option to fetch to your planet board.
 * Fewer cards require "active/idle" toggle because combat rolls know more about the situation.
+* Turn order (upper right) includes the strategy card pick(s), faction, and score.
 
 Mentak:
 * Combat roller adds an "ambush" button when appropriate.
