@@ -27,6 +27,8 @@ Lighting is a little different in TTPG.  Turning up "brightness" to 1.2 or there
 Enable zoom for "ground" (locked) objects to be able to alt-zoom things like faction sheets:
 _"Game" > "Show advanced interface settings" > "Object zoom for ground objects"_
 
+Also under advanced settings is a slider to control pointer size, shrink to the smallest size or whatever suits you.
+
 Recommended TTPG settings (especially for laptops!):
 
 ![recommended settings](https://thumb.modcdn.io/mods/d41d/1732619/thumb_1020x2000/screenshot2022-08-18at1.19.png)
