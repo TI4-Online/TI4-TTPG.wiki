@@ -26,13 +26,13 @@ Same tools, different place: the TTPG mod centralizes tools into a shared game U
 
 ### TI4-TTS features not (yet) in TTPG:
 
-* Franken draft.
 * Manual combat roller (set the unit counts yourself).
 
 Some screen UI is waiting for movable windows.  In the interim, strategy card popups appear in each player area.
 
 ### TI4-TTPG features not in TTS:
 
+* Plague action card adds a plague option to system menus.
 * Codex 3 as a setup time option.
 * Unit, command token bags show remaining count.
 * Faction re-packing, click to put everything back and choose a different one.
