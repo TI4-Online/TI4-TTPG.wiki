@@ -24,8 +24,7 @@ The default TTPG settings are very generous, you may wish to turn down some vide
 
 Lighting is a little different in TTPG.  Turning up "brightness" to 1.2 or thereabouts looks great.
 
-Enable zoom for "ground" (locked) objects to be able to alt-zoom things like faction sheets and right-clicking system tiles:
-_"Game" > "Show advanced interface settings" > "Ground Object Interaction"_
+If you like the TTS style camera-keeps-sliding movement turn it on by settings > game > show advanced button > set "camera acceleration" to "low".
 
 Also under advanced settings is a slider to control pointer size, shrink to the smallest size or whatever suits you.
 
