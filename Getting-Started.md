@@ -22,8 +22,6 @@ Once you have a mod.io account subscribe to the TI4 mod, TTPG will automatically
 
 The default TTPG settings are very generous, you may wish to turn down some video settings such as downgrade "Epic" to "High" and limit the maximum frame rate.
 
-Lighting is a little different in TTPG.  Turning up "brightness" to 1.2 or thereabouts looks great.
-
 If you like the TTS style camera-keeps-sliding movement turn it on by settings > game > show advanced button > set "camera acceleration" to "low".
 
 Also under advanced settings is a slider to control pointer size, shrink to the smallest size or whatever suits you.
