@@ -30,7 +30,7 @@ Recommended TTPG settings (especially for laptops!):
 
 ![recommended settings](https://thumb.modcdn.io/mods/d41d/1732619/thumb_1020x2000/screenshot2022-08-18at1.19.png)
 
-Players may wish to add shift+key to some keybindings to prevent accidentally changing camera mode, etc, when errantly typing a chat message before opening the chat window.  In particular:
+Players may wish to add shift+key to some keybindings to prevent accidentally changing camera mode, etc, when errantly typing a chat message before opening the chat window.  Go to settings > keys, click a keybinding to change it (or wait a moment to leave it blank).  In particular:
 
 * Switch Camera Mode (z)
 * Reset View (p)
