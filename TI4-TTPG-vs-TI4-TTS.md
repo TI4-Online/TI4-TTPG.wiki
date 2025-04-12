@@ -80,8 +80,6 @@ For Streamers:
 
 ### Known TTPG bugs:
 
-TTPG has been extremely responsive, fixing bugs usually within a single release cycle.  Known bugs at the time of this writing:
-
-* Alt-zoom on a card sometimes drops, pressing alt again restores the zoom (have not been able to reproduce reliably).
+TTPG has been extremely responsive, fixing bugs usually within a single release cycle.
 
 Not a bug per-se, but the default TTPG graphics settings are cranked to 11 and may not be suitable especially for laptops.  See the "getting started" wiki here for recommended graphics settings.
