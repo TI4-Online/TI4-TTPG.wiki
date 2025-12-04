@@ -1,3 +1,7 @@
+TI4 HAS MOVED!  USE THE "TI4 REVAMPED" MOD!
+
+<https://mod.io/g/tabletopplayground/m/ti4-ttpg-ts#description
+
 # Installation
 
 ### Tabletop Playground (TTPG)
@@ -14,7 +18,10 @@ TTPG uses mod.io to host content.  Create a mod.io account, then click the mod.i
 
 ### TI4-Online TTPG mod
 
-<https://tabletopplayground.mod.io/ti4>
+OLD VERSION: <https://tabletopplayground.mod.io/ti4>
+NEW TI4 REVAMPED: <https://mod.io/g/tabletopplayground/m/ti4-ttpg-ts#description
+
+***
 
 Once you have a mod.io account subscribe to the TI4 mod, TTPG will automatically download it.  When someone joins a game they will be prompted to download the mod if they don't already have it.  Using a higher resolution scale generates crisper images (combine with capping frame rate to 30 to offset the resolution cost).
 
